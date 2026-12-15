@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>ドパタン サポート</title>
+<style>
+:root{--bg:#fff;--fg:#1b1b1f;--sub:#555;--line:#ddd;--th:#f3f4f6;--mark:#fff3bf;--link:#1a56a6}
+@media (prefers-color-scheme:dark){:root{--bg:#121214;--fg:#ececf0;--sub:#aaa;--line:#333;--th:#1f1f24;--mark:#4a3f10;--link:#8ab4f8}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-size:16px;line-height:1.8;word-break:normal;overflow-wrap:anywhere}
+main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.5rem;line-height:1.4;margin:0 0 .5rem}
+h2{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--line)}
+h3{font-size:1rem;margin:1.4rem 0 .4rem}
+p{margin:.6rem 0}
+.meta{color:var(--sub);font-size:.95rem;margin:0}
+ul{margin:.4rem 0 .8rem;padding-left:1.4em}
+li{margin:.25rem 0}
+li ul{margin:.2rem 0 .2rem}
+.tbl{overflow-x:auto;margin:.8rem 0}
+table{border-collapse:collapse;width:100%;font-size:.93rem;line-height:1.6}
+th,td{border:1px solid var(--line);padding:.5em .6em;text-align:left;vertical-align:top}
+th{background:var(--th)}
+/* 3列以上の表は、スマホの幅では1行を1枚のカードにして縦に並べる（列をつぶして1文字ずつ折れるのを防ぐ） */
+@media (min-width:521px){table.stack td:first-child,table.stack th:first-child{min-width:8em}}
+@media (max-width:520px){
+  table.stack,table.stack tbody{display:block;width:100%}
+  table.stack thead{display:none}
+  table.stack tr{display:block;border:1px solid var(--line);border-radius:8px;margin:.7rem 0;overflow:hidden}
+  table.stack td{display:block;border:0;border-top:1px solid var(--line);padding:.45em .7em}
+  table.stack td:first-child{border-top:0;background:var(--th);font-weight:700}
+  table.stack td::before{content:attr(data-th) "：";color:var(--sub);font-size:.85em;font-weight:400}
+  table.stack td:first-child::before{content:none}
+}
+mark{background:var(--mark);color:inherit;padding:0 .15em;border-radius:3px}
+a{color:var(--link)}
+footer{margin-top:3rem;color:var(--sub);font-size:.85rem;border-top:1px solid var(--line);padding-top:1rem}
+</style>
+</head>
+<body>
+<main>
+<h1>ドパタン サポート</h1>
+<p class="meta">運営者：Yoshikazu Nishimura</p>
+<p>大学受験の英単語・英熟語アプリ「ドパタン」（表示名 DOPATAN）のサポートページです。</p>
+
+<h2>お問い合わせ</h2>
+<p>使い方の質問、不具合、まちがいの報告、アカウントの削除の希望などは、次のメールに送ってください。</p>
+<p><a href="mailto:nishimura.apps+dopatan@gmail.com">nishimura.apps+dopatan@gmail.com</a></p>
+<p>不具合の時は、使っている機種（iPhone の機種名や Android の機種名）と、どの画面で何をした時に起きたかを書いてもらえると、早く直せます。</p>
+
+<h2>よくある質問</h2>
+<h3>月額プランを解約したい</h3>
+<p>iPhone は「設定」アプリ → 自分の名前 →「サブスクリプション」から解約できます。Android は Google Play ストアの「お支払いと定期購入」→「定期購入」から解約できます。次の更新日の24時間前までに解約してください。</p>
+<h3>機種を変えた・アプリを入れ直したら、有料プランが使えない</h3>
+<p>購入の画面の「購入を復元」を押してください。買った時と同じ Apple または Google のアカウントでログインしている必要があります。</p>
+<h3>機種を変えても、学習記録を引き継ぎたい</h3>
+<p>アプリの設定の「学習記録の引き継ぎ」でサインインすると、記録を預けられます。新しい機種で同じ方法でサインインすると、記録が戻ります。</p>
+<h3>アカウントを消したい</h3>
+<p>アプリの設定 →「対戦のアカウント」または「学習記録の引き継ぎ」→「アカウントを消す」で、サーバーにあるあなたの情報をすべて消せます。アプリを消してしまった時は、上のメールに「アカウントの削除の希望」と、ログインに使った方法（Apple か Google か）を書いて送ってください。</p>
+<h3>気になるニックネームの人がいる</h3>
+<p>志望校マッチやランキングで相手の名前を押すと、通報とブロックができます。</p>
+
+<h2>関連するページ</h2>
+<ul>
+<li><a href="terms.html">利用規約</a></li>
+<li><a href="privacy.html">プライバシーポリシー</a></li>
+</ul>
+<footer>© 2026 Yoshikazu Nishimura</footer>
+</main>
+</body>
+</html>
