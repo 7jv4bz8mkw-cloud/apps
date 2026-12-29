@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Taxi Lab 特定商取引法に基づく表記</title>
+<style>
+:root{--bg:#fff;--fg:#1b1b1f;--sub:#555;--line:#ddd;--th:#f3f4f6;--mark:#fff3bf;--link:#1a56a6}
+@media (prefers-color-scheme:dark){:root{--bg:#121214;--fg:#ececf0;--sub:#aaa;--line:#333;--th:#1f1f24;--mark:#4a3f10;--link:#8ab4f8}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-size:16px;line-height:1.8;word-break:normal;overflow-wrap:anywhere}
+main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.5rem;line-height:1.4;margin:0 0 .5rem}
+h2{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--line)}
+h3{font-size:1rem;margin:1.4rem 0 .4rem}
+p{margin:.6rem 0}
+.meta{color:var(--sub);font-size:.95rem;margin:0}
+ul,ol{margin:.4rem 0 .8rem;padding-left:1.4em}
+li{margin:.25rem 0}
+li ul{margin:.2rem 0 .2rem}
+.tbl{overflow-x:auto;margin:.8rem 0}
+table{border-collapse:collapse;width:100%;font-size:.93rem;line-height:1.6}
+th,td{border:1px solid var(--line);padding:.5em .6em;text-align:left;vertical-align:top}
+th{background:var(--th)}
+/* 3列以上の表は、スマホの幅では1行を1枚のカードにして縦に並べる（列をつぶして1文字ずつ折れるのを防ぐ） */
+@media (min-width:521px){table.stack td:first-child,table.stack th:first-child{min-width:8em}}
+@media (max-width:520px){
+  table.stack,table.stack tbody{display:block;width:100%}
+  table.stack thead{display:none}
+  table.stack tr{display:block;border:1px solid var(--line);border-radius:8px;margin:.7rem 0;overflow:hidden}
+  table.stack td{display:block;border:0;border-top:1px solid var(--line);padding:.45em .7em}
+  table.stack td:first-child{border-top:0;background:var(--th);font-weight:700}
+  table.stack td::before{content:attr(data-th) "：";color:var(--sub);font-size:.85em;font-weight:400}
+  table.stack td:first-child::before{content:none}
+}
+mark{background:var(--mark);color:inherit;padding:0 .15em;border-radius:3px}
+a{color:var(--link)}
+footer{margin-top:3rem;color:var(--sub);font-size:.85rem;border-top:1px solid var(--line);padding-top:1rem}
+table:not(.stack) td:first-child,table:not(.stack) th:first-child{min-width:7.5em}
+</style>
+</head>
+<body>
+<main>
+<h1>特定商取引法に基づく表記（Taxi Lab）</h1>
+<p>「Taxi Lab」の有料プランについての、特定商取引法に基づく表記です。</p>
+<div class="tbl"><table><thead><tr><th>項目</th><th>内容</th></tr></thead><tbody><tr><td data-th="項目">販売事業者</td><td data-th="内容">Yoshikazu Nishimura（戸籍上の漢字の氏名は、請求があれば、遅滞なく開示します）</td></tr><tr><td data-th="項目">運営責任者</td><td data-th="内容">Yoshikazu Nishimura</td></tr><tr><td data-th="項目">所在地</td><td data-th="内容">請求があったら、遅滞なく開示します。下のメールアドレスへご連絡ください。</td></tr><tr><td data-th="項目">電話番号</td><td data-th="内容">請求があったら、遅滞なく開示します。下のメールアドレスへご連絡ください。</td></tr><tr><td data-th="項目">メールアドレス</td><td data-th="内容"><a href="mailto:nishimura.apps%2Btaxilabo@gmail.com">nishimura.apps+taxilabo@gmail.com</a></td></tr><tr><td data-th="項目">販売する物</td><td data-th="内容">タクシー乗務員向けアプリ「Taxi Lab」の有料プラン（インターネット上のサービス。形のある商品はありません）</td></tr><tr><td data-th="項目">販売価格</td><td data-th="内容">スタンダード 月350円または年3,500円、プレミアム 月600円または年6,000円（税込）。無料ライトは無料（初めて日報を入れた日から1か月は、全部の機能を試せます。運営者が招いたテスターは、本アプリを公開した日から3か月間、全部の機能を無料で使えます。どちらも、終わっても自動で料金がかかることはありません）</td></tr><tr><td data-th="項目">料金以外にかかる費用</td><td data-th="内容">インターネット接続の通信料は、お客様の負担です。そのほかの費用はかかりません。</td></tr><tr><td data-th="項目">お支払い方法</td><td data-th="内容">Apple の App内課金。申し込みは、iPhone アプリ版からできます。ウェブ版では売っていません。</td></tr><tr><td data-th="項目">お支払い時期</td><td data-th="内容">申し込んだ時と、その後は更新のたびに、Apple が請求します。</td></tr><tr><td data-th="項目">サービスの提供時期</td><td data-th="内容">お支払いの手続きが終わったあと、すぐに使えます。</td></tr><tr><td data-th="項目">契約の期間・自動更新</td><td data-th="内容">月払いは月ごと、年払いは年ごとの自動更新です。解約するまで続き、更新のたびに、上の販売価格がかかります。</td></tr><tr><td data-th="項目">解約の方法</td><td data-th="内容">iPhone の「設定」→ 一番上のあなたの名前 →「サブスクリプション」から、いつでも解約できます。更新日の24時間前までに手続きすると、次の期間の料金はかかりません。解約しても、支払った期間の終わりまでは使えます。アカウントを消しただけでは、解約になりません。</td></tr><tr><td data-th="項目">返品・返金・キャンセル</td><td data-th="内容">お客様の都合による返品やキャンセルは、受け付けていません。返金は、Apple の手続き（<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>）で申請してください。返金するかどうかは、Apple が判断します。</td></tr><tr><td data-th="項目">動作環境</td><td data-th="内容">iOS 15 以上の iPhone</td></tr><tr><td data-th="項目">申し込みの有効期限・特別な条件</td><td data-th="内容">なし</td></tr><tr><td data-th="項目">販売数量の制限</td><td data-th="内容">なし。ただし、日報の写真の読み取りは、1人1日10回までです。</td></tr><tr><td data-th="項目">表現・商品に関する注意</td><td data-th="内容">日報の読み取りはAIが行い、誤りが出ることがあります。数字は、必ず、ご自身で元の日報と見比べて確かめてください（利用規約 第9条）。</td></tr></tbody></table></div>
+<p>制定日：2026年12月29日</p>
+<footer><a href="terms.html">利用規約</a>　<a href="privacy.html">プライバシーポリシー</a></footer>
+</main>
+</body>
+</html>
